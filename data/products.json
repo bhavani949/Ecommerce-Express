@@ -1,0 +1,93 @@
+[
+    {
+        "id": 1,
+        "brand": "DHARSHU",
+        "title": "Women pure Cotton Kurta 1",
+        "price": 1500,
+        "orginalPrice": 3000,
+        "discount": 10,
+        "image": "/images/user1.1.jpg"
+   
+    },
+    {
+        "id": 2,
+        "brand": "DHARSHU",
+        "title": "Women chudi long",
+        "price": 1800,
+        "orginalPrice": 2500,
+        "discount": 10,
+        "image": "/images/user2.jpg"
+    },
+    {
+        "id": 3,
+        "brand": "DHARSHU",
+        "title": "Women Anarkali 1",
+        "price": 2800,
+        "orginalPrice": 3499,
+        "discount": 10,
+        "image": "/images/user3.jpg"
+    },
+    {
+        "id": 4,
+        "brand": "DHARSHU",
+        "title": "Women pure Cotton nighty1",
+        "price": 580,
+        "orginalPrice": 1000,
+        "discount": 10,
+        "image": "/images/user4.jpg"
+    },
+    {
+        "id": 5,
+        "brand": "DHARSHU",
+        "title": "Women unstich chudi",
+        "price": 1400,
+        "orginalPrice": 2000,
+        "discount": 10,
+        "image": "/images/user5.jpg"
+    },
+    {
+        "id": 6,
+        "brand": "DHARSHU",
+        "title": "Women frock",
+        "price": 4000,
+        "orginalPrice": 5000,
+        "discount": 10,
+        "image": "/images/user6.jpg"
+    },
+    {
+        "id": 7,
+        "brand": "DHARSHU",
+        "title": "Women party wear 1",
+        "price": 3000,
+        "orginalPrice": 3499,
+        "discount": 10,
+        "image": "/images/user7.jpg"
+    },
+    {
+        "id": 8,
+        "brand": "DHARSHU",
+        "title": "Womens cotton saree",
+        "price": 2333,
+        "orginalPrice": 2899,
+        "discount": 10,
+        "image": "/images/user8.jpg"
+    },
+    {
+        "id": 9,
+        "brand": "DHARSHU",
+        "title": "Women jeans",
+        "price": 758,
+        "orginalPrice": 980,
+        "discount": 10,
+        "image": "/images/user9.jpg"
+    },
+    {
+        "id": 10,
+        "brand": "DHARSHU",
+        "title": "Women t-shirt",
+        "price": 499,
+        "orginalPrice": 899,
+        "discount": 10,
+        "image": "/images/user10.jpg"
+}
+]
